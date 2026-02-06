@@ -1,15 +1,14 @@
-
-
+import LudoBoard from './LudoBoard';
 import './App.css'
-import LikeButton from './LikeButton';
 
 function App() {
-  
+
+
   return (
     <>
-    <LikeButton/>
-   
+    <LudoBoard/>
       
+        
     </>
   )
 }
